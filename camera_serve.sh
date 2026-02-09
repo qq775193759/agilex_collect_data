@@ -1,0 +1,1 @@
+gnome-terminal  --tab --title="camera" -- bash -c "cd ~/cobot_magic/camera_ws; source devel/setup.bash; roslaunch astra_camera multi_camera.launch; exec bash"
